@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation Engine | Sudhir Kumar Panda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Portfolio<span class="accent">.</span></a>
+
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-list">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero--project container">
+            <div class="hero-content">
+                <a href="index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+                <h1 class="hero-title fade-in-up">Simulation Engine</h1>
+                <p class="hero-subtitle fade-in-up delay-1">High-fidelity physics simulation engine for complex system
+                    modeling and prediction.</p>
+                <div class="project-actions fade-in-up delay-2">
+                    <a href="#" class="btn btn-primary">View Live Demo</a>
+                    <a href="#" class="btn btn-outline">View Code</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-content-section">
+            <div class="container">
+                <div class="project-showcase reveal">
+                    <img src="assets/images/project-sim-ui.png" alt="Simulation Engine Interface"
+                        class="project-ui-screenshot">
+                </div>
+
+                <div class="project-info-grid reveal">
+                    <div class="project-description">
+                        <h2>Overview</h2>
+                        <p>The Simulation Engine is designed to model and predict the behavior of complex systems under
+                            various conditions. It allows users to define parameters, set up constraints, and run Monte
+                            Carlo simulations to analyze potential outcomes.</p>
+                        <p>Built for performance, the engine can handle thousands of concurrent entities and provides
+                            real-time visual feedback through a WebGL-based rendering system. It is currently used for
+                            logistics optimization and network traffic analysis.</p>
+
+                        <h3>Key Features</h3>
+                        <ul>
+                            <li>Real-time physics simulation</li>
+                            <li>Node-based scenario editor</li>
+                            <li>Data visualization & reporting</li>
+                            <li>High-performance multi-threading</li>
+                        </ul>
+                    </div>
+                    <div class="project-meta">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">WebAssembly</span>
+                            <span class="tech-tag">Three.js</span>
+                            <span class="tech-tag">WebGL</span>
+                            <span class="tech-tag">Vue.js</span>
+                        </div>
+
+                        <h3>Role</h3>
+                        <p>Technical Product Manager</p>
+
+                        <h3>Timeline</h3>
+                        <p>6 Months</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sudhir Kumar Panda. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

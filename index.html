@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="Portfolio of a Creative Developer showcasing projects and skills.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Portfolio<span class="accent">.</span></a>
+
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero container">
+            <div class="hero-content">
+                <span class="greeting fade-in">Hello, I'm</span>
+                <h1 class="hero-title fade-in-up">Sudhir Kumar <span class="accent">Panda</span></h1>
+                <p class="hero-subtitle fade-in-up delay-1">Product Manager | B2B SaaS & HR-Tech Specialist</p>
+                <div class="hero-buttons fade-in-up delay-2">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in delay-3">
+                <img src="assets/images/hero-infographic.png" alt="Product Management Infographic" class="hero-image">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section container">
+            <h2 class="section-title">About <span class="accent">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="assets/images/about-avatar.png" alt="Sudhir Kumar Panda" class="profile-image">
+                </div>
+                <div class="about-text reveal">
+                    <p>Product Manager with 6+ years in B2B SaaS and HR-Tech, leading cross-functional teams to build
+                        AI-powered, API-integrated, and accessibility-compliant platforms.</p>
+                    <p>Experienced in driving roadmap delivery, conducting user research, and developing
+                        developer-facing and customer-centric features. Proven success in launching products that reduce
+                        manual effort (-80%), improve adoption (+25%), and drive security compliance (+40%).</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">6+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Key Products Launched</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section container">
+            <h2 class="section-title">My <span class="accent">Skills</span></h2>
+            <div class="skills-wrapper reveal">
+                <div class="skill-category">
+                    <h3>Product Strategy</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Roadmap Delivery</span>
+                        <span class="skill-tag">User Research</span>
+                        <span class="skill-tag">Systems Thinking</span>
+                        <span class="skill-tag">GTM Strategy</span>
+                        <span class="skill-tag">Agile/Scrum</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">API-First Platforms</span>
+                        <span class="skill-tag">AI/ML Integration</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Schema Modeling</span>
+                        <span class="skill-tag">RAG & GenAI</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JIRA</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Mixpanel</span>
+                        <span class="skill-tag">Google Analytics</span>
+                        <span class="skill-tag">Miro</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section container">
+            <h2 class="section-title">Featured <span class="accent">Work</span></h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <a href="project-ai.html" class="project-card-link">
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="assets/images/project-ai.png" alt="AI-Based Transcription">
+                        </div>
+                        <div class="project-content">
+                            <h3>AI-Based Transcription</h3>
+                            <p>Automated audio-to-text conversion with speaker diarization and sentiment analysis.</p>
+                            <div class="tags">
+                                <span>Python</span>
+                                <span>React</span>
+                                <span>OpenAI</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Project Card 2 -->
+                <a href="project-sim.html" class="project-card-link">
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="assets/images/project-sim.png" alt="Simulation Engine">
+                        </div>
+                        <div class="project-content">
+                            <h3>Simulation Engine</h3>
+                            <p>High-fidelity physics simulation engine for complex system modeling and prediction.</p>
+                            <div class="tags">
+                                <span>C++</span>
+                                <span>WebAssembly</span>
+                                <span>Three.js</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+
+                <!-- Project Card 3 -->
+                <a href="project-hack.html" class="project-card-link">
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="assets/images/project-hack.png" alt="Hackathon Platform">
+                        </div>
+                        <div class="project-content">
+                            <h3>Hackathon Platform</h3>
+                            <p>End-to-end management platform for organizing and judging global hackathons.</p>
+                            <div class="tags">
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                                <span>Socket.io</span>
+                            </div>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section container">
+            <div class="contact-wrapper reveal">
+                <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+                <p class="contact-text">Open to discussing product opportunities, API integrations, or AI/ML
+                    initiatives.</p>
+                <a href="mailto:sksudhirkumar27@gmail.com" class="btn btn-primary">sksudhirkumar27@gmail.com</a>
+
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="mailto:sksudhirkumar27@gmail.com" aria-label="Email">Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sudhir Kumar Panda. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
